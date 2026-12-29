@@ -65,27 +65,26 @@ Photos of the outsole are not stored, but a short written remark about tread wea
 npm install github:fehoz/fezog
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Need | Detail |
 |---|---|
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--report json` | print findings as one JSON object per line |
-| `--fix` | write a corrected copy next to the input |
-| `--quiet` | print nothing, only set the exit code |
+| Runtime | Any current TypeScript runtime, Node 20 or later |
+| Dependencies | No runtime packages |
+| Types | Type definitions ship with the package |
+| Licence | MIT, see the LICENSE file |
+| Tests | Examples in this file are kept runnable |
 
 ## FAQ
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**How do I check a change?**
+Run the test suite; a change needs a passing test.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Are types included?**
+Yes, types ship with it.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Can I use it at work?**
+MIT. Commercial use is fine.
 
 ## Contributing
 

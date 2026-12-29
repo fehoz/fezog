@@ -63,28 +63,27 @@ After the loaf comes out, `plan.review({ crumb: "tight", rise: "low" })` stores 
 npm install github:fehoz/fezog
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Topic | What to expect |
 |---|---|
-| `--stdin` | read from standard input instead of a file |
-| `--fix` | write a corrected copy next to the input |
-| `--max N` | stop after N problems |
-| `--quiet` | print nothing, only set the exit code |
+| Runtime | Any current TypeScript runtime, Node 20 or later |
+| Dependencies | None at runtime |
+| Types | Type definitions ship with the package |
+| Licence | MIT |
+| Tests | Each bug fix comes with a test |
 
 ## FAQ
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**How is it tested?**
+Run the test suite; a change needs a passing test.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**What do I need to run it?**
+Node 20 or later. Nothing else has to be installed.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Can I use it at work?**
+It is MIT licensed, so use it freely and keep the notice.
 
 ## Contributing
 
-Small pull requests with a test case are welcome.
+Please include the exact input that misbehaves.

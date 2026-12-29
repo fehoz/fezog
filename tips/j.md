@@ -55,32 +55,3 @@ Every test vector from the standard is in the test folder, plus random round tri
 ## Versions
 
 Releases follow semantic versioning. Strict decoding will never become more lenient within a major version.
-
-## Links
-
-- [Releases](https://github.com/fehoz/fezog/releases)
-- [Wiki](https://github.com/fehoz/fezog/wiki)
-
-## Options
-
-| Flag | What it does |
-|---|---|
-| `--stdin` | read from standard input instead of a file |
-| `--fix` | write a corrected copy next to the input |
-| `--max N` | stop after N problems |
-| `--quiet` | print nothing, only set the exit code |
-
-## FAQ
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
-
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
-
-## Contributing
-
-Small pull requests with a test case are welcome.
