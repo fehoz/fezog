@@ -70,28 +70,27 @@ Grennoxnol cannot see damp patches, flaking layers or the texture of a wall. Rou
 npm install github:fehoz/fezog
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Item | What to expect |
 |---|---|
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--quiet` | print nothing, only set the exit code |
-| `--max N` | stop after N problems |
-| `--report json` | print findings as one JSON object per line |
+| Runtime | Node 20 or later; older releases are not tested |
+| Dependencies | None at runtime |
+| Types | Typed throughout, no extra package needed |
+| Licence | MIT, see the LICENSE file |
+| Tests | Run them before sending a change |
 
 ## FAQ
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**How is it tested?**
+Add a test for the case you care about and run the suite.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**Can I use it with type checking?**
+Yes, types ship with it.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**What is the licence?**
+MIT. Commercial use is fine.
 
 ## Contributing
 
-Issues with a minimal failing input are the most useful kind of report.
+Please include the exact input that misbehaves.

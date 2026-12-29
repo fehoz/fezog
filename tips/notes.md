@@ -80,26 +80,27 @@ MIT
 - [Releases](https://github.com/fehoz/fezog/releases)
 - [Wiki](https://github.com/fehoz/fezog/wiki)
 
-## Options
+## Requirements
 
-| Flag | What it does |
+| Item | Notes |
 |---|---|
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--fix` | write a corrected copy next to the input |
-| `--quiet` | print nothing, only set the exit code |
-| `--stdin` | read from standard input instead of a file |
+| Runtime | Node 20 or later |
+| Dependencies | Only the standard library |
+| Types | Type definitions ship with the package |
+| Licence | MIT |
+| Tests | Run them before sending a change |
 
 ## FAQ
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**Can I use it at work?**
+It is MIT licensed, so use it freely and keep the notice.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**What do I need to run it?**
+Node 20 or later. Nothing else has to be installed.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**Are there any dependencies?**
+No, installing it adds only this package.
 
 ## Contributing
 
-Issues with a minimal failing input are the most useful kind of report.
+Issues with a minimal failing example are the most useful kind of report.

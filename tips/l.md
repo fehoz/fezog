@@ -56,32 +56,3 @@ Probabilities are stored as integer counts over a common denominator until you a
 ## Design notes
 
 The library has no random number generator on purpose. Rolling dice during a game is the job of the players or the app, while this package answers questions about what could happen. Keeping those concerns apart makes results easy to check by hand for small pools.
-
-## Links
-
-- [Releases](https://github.com/fehoz/fezog/releases)
-- [Wiki](https://github.com/fehoz/fezog/wiki)
-
-## Options
-
-| Flag | What it does |
-|---|---|
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--max N` | stop after N problems |
-| `--report json` | print findings as one JSON object per line |
-| `--quiet` | print nothing, only set the exit code |
-
-## FAQ
-
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
-
-## Contributing
-
-Small pull requests with a test case are welcome.

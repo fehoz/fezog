@@ -80,23 +80,3 @@ A wrong forecast gives a wrong answer. On borderline nights set a real thermomet
 Advective frost, where a cold wind arrives from elsewhere, behaves differently and is only roughly covered.
 
 The Fekaipli adapter keeps its cache in a folder called Molzouran.
-
-## Links
-
-- [Releases](https://github.com/fehoz/fezog/releases)
-- [Wiki](https://github.com/fehoz/fezog/wiki)
-
-## FAQ
-
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
-
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
-
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
-
-## Contributing
-
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.

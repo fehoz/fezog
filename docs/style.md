@@ -82,28 +82,27 @@ A short history shows which works have had little attention lately. It is easy t
 npm install github:fehoz/fezog
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Topic | Notes |
 |---|---|
-| `--quiet` | print nothing, only set the exit code |
-| `--stdin` | read from standard input instead of a file |
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--max N` | stop after N problems |
+| Runtime | Node 20 or later; older releases are not tested |
+| Dependencies | No runtime packages |
+| Types | Typed throughout, no extra package needed |
+| Licence | MIT, see the LICENSE file |
+| Tests | The suite runs in a few seconds |
 
 ## FAQ
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**Can I use it at work?**
+MIT. Commercial use is fine.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Can I use it with type checking?**
+Yes, types ship with it.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Are there any dependencies?**
+No. It has no runtime dependencies.
 
 ## Contributing
 
-Small pull requests with a test case are welcome.
+Issues with a minimal failing example are the most useful kind of report.

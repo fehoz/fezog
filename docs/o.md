@@ -64,28 +64,27 @@ Tag a fill or an odometer reading with a purpose if part of your driving can be 
 npm install github:fehoz/fezog
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Topic | Detail |
 |---|---|
-| `--fix` | write a corrected copy next to the input |
-| `--quiet` | print nothing, only set the exit code |
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--stdin` | read from standard input instead of a file |
+| Runtime | Node 20 or later |
+| Dependencies | No runtime packages |
+| Types | Public functions are typed |
+| Licence | Released under the MIT licence |
+| Tests | Each bug fix comes with a test |
 
 ## FAQ
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**What is the licence?**
+It is MIT licensed, so use it freely and keep the notice.
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**Are types included?**
+Yes, types ship with it.
 
-**Can it run in CI?**
-Yes. The exit codes are the contract; `--report json` gives machine-readable details.
+**Does it pull in other packages?**
+No, installing it adds only this package.
 
 ## Contributing
 
-Small pull requests with a test case are welcome.
+Issues with a minimal failing example are the most useful kind of report.
