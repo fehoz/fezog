@@ -76,28 +76,27 @@ The finished menu can be exported as plain text and pinned to the fridge the eve
 npm install github:fehoz/fezog
 ```
 
-No runtime dependencies. Tested with Node 20+.
+## Requirements
 
-## Options
-
-| Flag | What it does |
+| Need | What to expect |
 |---|---|
-| `--strict` | fail on the first problem instead of collecting all of them |
-| `--max N` | stop after N problems |
-| `--quiet` | print nothing, only set the exit code |
-| `--stdin` | read from standard input instead of a file |
+| Runtime | Any current TypeScript runtime, Node 20 or later |
+| Dependencies | None at runtime |
+| Types | Type definitions ship with the package |
+| Licence | Released under the MIT licence |
+| Tests | The suite runs in a few seconds |
 
 ## FAQ
 
-**Why not use a bigger library?**
-Use one if you already depend on it. This is for scripts and CI jobs where a single file is easier to audit.
+**What is the licence?**
+MIT. Commercial use is fine.
 
-**Does it change my files?**
-Only with `--fix`, and then it writes a new file; the input is never modified in place.
+**How is it tested?**
+Add a test for the case you care about and run the suite.
 
-**Is the output stable?**
-Yes. Findings are sorted, so two runs over the same input produce identical output.
+**Can I use it with type checking?**
+Yes. Public functions are typed.
 
 ## Contributing
 
-Please include the exact input that misbehaves; edge cases are the whole point of this tool.
+Please include the exact input that misbehaves.
